@@ -1,0 +1,11 @@
+{
+  "name": "news-image-20261127",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
